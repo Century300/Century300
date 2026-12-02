@@ -82,16 +82,16 @@
 ### 📰 Today (2026-11-30) Cybersecurity News from [TheHackerNews.com](https://TheHackerNews.com)
 
 <!-- THEHACKERNEWS:START -->
-- [GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps](https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html)
-- [easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html)
-- [⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle](https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html)
-- [Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html)
-- [ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html)
-- [Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry](https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html)
-- [Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money](https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html)
-- [Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)
-- [pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
-- [Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign](https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html)
+- [WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
+- [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
+- [Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers&#39; API Keys](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
+- [Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
+- [3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control](https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html)
+- [ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets](https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html)
+- [New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners](https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html)
+- [USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html)
+- [Hackers Breach Canada&#39;s Military Export Permit System in Suspected AI-Assisted Attack](https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html)
+- [Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html)
 <!-- THEHACKERNEWS:END -->
 
 ➡️ [more news...](https://www.TheHackerNews.com/)
