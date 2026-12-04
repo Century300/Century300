@@ -82,16 +82,16 @@
 ### 📰 Today (2026-12-03) Cybersecurity News from [TheHackerNews.com](https://TheHackerNews.com)
 
 <!-- THEHACKERNEWS:START -->
-- [Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)
-- [Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html)
-- [HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html)
-- [New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
-- [Foundational Doesn&#39;t Mean Easy: The Security Questions Business Leaders Should Ask About AI](https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html)
-- [New TZRat Android Malware Silently Hijacks Phones and Streams Victims&#39; Screens](https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html)
-- [Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes](https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html)
-- [WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
-- [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
-- [Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers&#39; API Keys](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
+- [GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
+- [Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
+- [ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
+- [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
+- [New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)
+- [U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
+- [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
+- [Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
+- [ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories](https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html)
+- [Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html)
 <!-- THEHACKERNEWS:END -->
 
 ➡️ [more news...](https://www.TheHackerNews.com/)
